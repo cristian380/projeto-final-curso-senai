@@ -1,0 +1,92 @@
+{
+  "pessoas": [
+    {
+      "id": "4147",
+      "nome": "cristian",
+      "email": "santannarege@gmail.com",
+      "endereco": {
+        "cep": "21051400"
+      }
+    },
+    {
+      "id": "987d",
+      "nome": "cristian",
+      "email": "santannarege@gmail.com",
+      "endereco": {
+        "cep": "21051400",
+        "uf": "21997243123"
+      }
+    },
+    {
+      "id": "1df0",
+      "nome": "cristian",
+      "email": "santannarege@gmail.com",
+      "endereco": {
+        "cep": "21051400",
+        "uf": "21997243123"
+      }
+    },
+    {
+      "id": "b41a",
+      "nome": "cristian",
+      "email": "santannarege@gmail.com",
+      "endereco": {
+        "cep": "21051400"
+      }
+    },
+    {
+      "id": "a1f5",
+      "nome": "222",
+      "email": "22@22.com",
+      "telefone": "2323232323",
+      "endereco": {
+        "cep": "25075100",
+        "locadrouro": "",
+        "bairro": "Jardim Vinte e Cinco de Agosto",
+        "uf": "RJ",
+        "logradouro": "Rua General Mitre",
+        "localidade": "Duque de Caxias"
+      }
+    },
+    {
+      "id": "52f3",
+      "nome": "Zé das Coves",
+      "email": "33@33.com",
+      "telefone": "2323232323",
+      "endereco": {
+        "cep": "25075100",
+        "locadrouro": "",
+        "bairro": "Jardim Vinte e Cinco de Agosto",
+        "uf": "RJ",
+        "logradouro": "Rua General Mitre",
+        "localidade": "Duque de Caxias"
+      }
+    },
+    {
+      "id": "be78",
+      "nome": "cristian",
+      "email": "santannarege@gmail.com",
+      "telefone": "21997243123",
+      "endereco": {
+        "cep": "21051400",
+        "locadrouro": "",
+        "bairro": "Inhaúma",
+        "uf": "RJ",
+        "logradouro": "Rua Palmeiras do Norte",
+        "localidade": "Rio de Janeiro"
+      }
+    }
+  ],
+  "usuarios": [
+    {
+      "id": "1",
+      "usuario": "admin",
+      "senha": "123456"
+    },
+    {
+      "id": "2",
+      "usuario": "aluno",
+      "senha": "senha123"
+    }
+  ]
+}
